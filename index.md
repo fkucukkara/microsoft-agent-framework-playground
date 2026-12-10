@@ -3,3 +3,4 @@
 Initialised by atlas init.
 
 - [Lessons](lessons/index.md)
+- [Decisions](decisions/index.md)
