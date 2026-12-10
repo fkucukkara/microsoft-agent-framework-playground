@@ -1,0 +1,4 @@
+[submodule ".atlas/github.com/fkucukkara/microsoft-agent-framework-playground"]
+	path = .atlas/github.com/fkucukkara/microsoft-agent-framework-playground
+	url = https://github.com/fkucukkara/microsoft-agent-framework-playground.git
+	branch = atlas

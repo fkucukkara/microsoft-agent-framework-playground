@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "stores": [
+    {
+      "id": "github.com/fkucukkara/microsoft-agent-framework-playground",
+      "ref": "atlas",
+      "path": ".atlas/github.com/fkucukkara/microsoft-agent-framework-playground",
+      "strategy": "shared"
+    }
+  ]
+}
