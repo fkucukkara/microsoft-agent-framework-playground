@@ -7,3 +7,7 @@ obj/
 .vs/
 .vscode/*
 !.vscode/extensions.json
+
+
+# APM dependencies
+apm_modules/

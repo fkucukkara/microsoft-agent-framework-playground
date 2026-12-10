@@ -1,0 +1,14 @@
+name: microsoft-agent-framework-playground
+version: 1.0.0
+description: APM project for microsoft-agent-framework-playground
+# Which agent platforms to deploy to (uncomment to pin):
+# targets:
+#   - copilot
+#   - claude
+
+dependencies:
+  apm:
+    - sergio-sisternes-epam/atlas#b012e92ef10aaaee451e99253ea2968066521ec7
+  mcp: []
+includes: auto
+scripts: {}
